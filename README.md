@@ -97,8 +97,6 @@ ai-study-notes-rag/
 └── README.md
 ```
 
-> `.env` should remain local and must **not** be uploaded to GitHub.
-
 ---
 
 ## ⚙️ Requirements
@@ -119,11 +117,9 @@ Python 3.12 is recommended for this project.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/ai-study-notes-rag.git
+git clone [https://github.com/marihajaved33/ai-study-notes-rag]
 cd ai-study-notes-rag
 ```
-
-Replace `YOUR-USERNAME` with your GitHub username.
 
 ---
 
